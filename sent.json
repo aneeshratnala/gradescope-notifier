@@ -9,25 +9,14 @@
   },
   "canvas:event-assignment-2028241": {
     "due": "2026-12-01T23:59:00-08:00",
-    "sent": []
+    "sent": [
+      12,
+      24
+    ]
   },
   "canvas:event-assignment-2028253": {
     "due": "2026-12-03T17:00:00+00:00",
     "sent": []
-  },
-  "canvas:event-assignment-2028254": {
-    "due": "2026-12-01T17:00:00+00:00",
-    "sent": [
-      12,
-      24
-    ]
-  },
-  "canvas:event-assignment-2028293": {
-    "due": "2026-12-01T17:00:00+00:00",
-    "sent": [
-      12,
-      24
-    ]
   },
   "canvas:event-assignment-2045640": {
     "due": "2026-12-10T23:00:00+00:00",
@@ -39,6 +28,12 @@
   },
   "canvas:event-assignment-2072085": {
     "due": "2026-12-02T20:00:00+00:00",
+    "sent": [
+      24
+    ]
+  },
+  "canvas:event-assignment-2073852": {
+    "due": "2026-12-02T23:59:00-08:00",
     "sent": []
   }
 }
